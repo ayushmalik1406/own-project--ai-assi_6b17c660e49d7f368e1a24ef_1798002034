@@ -1,0 +1,9 @@
+CampusFix: AI-Powered College Complaint & Service Management System
+
+CampusFix is a web application that lets students, faculty and staff report campus issues and track them until they are resolved. It replaces registers, messages and verbal complaints with one centralized platform.
+
+Users select the building, floor and room, then describe the problem by typing or voice input, with an optional photo. An AI service built with Scikit-Learn, using TF-IDF and Logistic Regression, classifies each complaint into one of seven categories and shows the words that influenced its prediction. The system sets the priority, routes the complaint to the relevant department, flags similar open complaints and sends low-confidence cases for manual review.
+
+Staff update the status from Submitted to In Progress to Resolved, and users receive notifications and can rate the work. Admins get analytics and can correct wrong categories, and those corrections can be used to retrain the model.
+
+The application uses React for the frontend, Node.js and Express for the backend, Python Flask for the AI service and SQLite for the database. The model has a saved test accuracy of 91.8%.
